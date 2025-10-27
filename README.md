@@ -22,7 +22,7 @@ CSV files are located in **tests/results/**
 ## Performance Visualization
 A boxplot was generated to visualize performance for each test case:
 
-![Latency Boxplot](tests/results/latency_boxplot.png)
+![Latency Boxplot](PRA5_models/tests/results/latency_boxplot.png)
 
 ## Submission
 A link to this GitHub repository has been submitted on Quercus.
